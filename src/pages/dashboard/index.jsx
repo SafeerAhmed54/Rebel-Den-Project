@@ -59,28 +59,33 @@ const DashboardContent = () => {
             </button>
           </div>
 
-          {/* Main Grid - Desktop shows all, Mobile shows one at a time */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-3 md:gap-6 flex-1 overflow-hidden">
-            {/* Left Panel - Projects */}
-            <div className={`lg:col-span-1 h-full overflow-hidden ${
+          {/* Main Grid - Desktop: 2 columns (Projects wider | Leaderboard), Mobile: 1 column with tabs */}
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-3 md:gap-6 flex-1 overflow-hidden">
+            {/* Left Panel - Projects (takes 3 columns) */}
+            <div className={`lg:col-span-3 h-full overflow-hidden ${
               activeMobileView === 'projects' ? 'block' : 'hidden lg:block'
             }`}>
               <ProjectList />
             </div>
 
-            {/* Middle Panel - Editor */}
-            <div className={`lg:col-span-1 h-full overflow-hidden ${
-              activeMobileView === 'notes' ? 'block' : 'hidden lg:block'
-            }`}>
-              <EditorPanel />
-            </div>
-
-            {/* Right Panel - Leaderboard */}
-            <div className={`lg:col-span-1 h-full overflow-hidden ${
+            {/* Right Panel - Leaderboard (takes 2 columns) */}
+            <div className={`lg:col-span-2 h-full overflow-hidden ${
               activeMobileView === 'leaderboard' ? 'block' : 'hidden lg:block'
             }`}>
               <Leaderboard />
             </div>
+
+            {/* Notes Panel - Only visible on mobile when NOTES tab is selected */}
+            <div className={`h-full overflow-hidden ${
+              activeMobileView === 'notes' ? 'block lg:hidden' : 'hidden'
+            }`}>
+              <EditorPanel />
+            </div>
+          </div>
+
+          {/* Editor Modal - Desktop Only (outside the grid) */}
+          <div className="hidden lg:block">
+            <EditorPanel />
           </div>
         </div>
       </div>

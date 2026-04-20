@@ -62,7 +62,7 @@ const Leaderboard = () => {
   }
 
   return (
-    <div className="bg-gray-50 rounded-lg md:rounded-xl p-4 md:p-6 h-full flex flex-col bg-gradient-to-t from-blue-500 to-blue-900 overflow-hidden relative">
+    <div className="bg-gray-50 rounded-[10%] md:rounded-xl p-4 md:p-6 h-full flex flex-col bg-gradient-to-t from-blue-500 to-blue-900 overflow-hidden relative">
       <div>
         <h2 className="text-lg md:text-2xl font-bold text-gray-800 mb-3 md:mb-4 flex items-center justify-center gap-2 text-white py-3 md:py-4 border border-white rounded-lg">
           <Trophy size={20} className="md:w-6 md:h-6" /> Leaderboard

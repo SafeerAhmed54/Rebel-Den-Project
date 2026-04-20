@@ -10,7 +10,7 @@ const Button = ({
   const variants = {
     default: 'text-gray-200 hover:bg-gray-700 hover:text-white rounded-lg',
     active: 'bg-gray-800 text-white shadow-lg transform scale-105 rounded-lg',
-    danger: 'text-red-500 hover:bg-red-900 hover:text-white bg-white rounded-full',
+    danger: 'text-red-500 hover:bg-red-900 hover:text-red-900 bg-white rounded-full',
     primary: 'bg-blue-600 text-white hover:bg-blue-700 rounded-lg shadow-md',
     secondary: 'bg-gray-200 text-gray-800 hover:bg-gray-300 rounded-lg',
   };
