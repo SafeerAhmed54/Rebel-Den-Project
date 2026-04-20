@@ -1,0 +1,133 @@
+{
+  "user": {
+    "name": "John Doe",
+    "avatar": "https://ui-avatars.com/api/?name=John+Doe&background=6366f1&color=fff",
+    "points": 1250,
+    "xp": 75,
+    "maxXp": 100
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-commerce Platform",
+      "description": "Build a full-stack e-commerce platform with React and Node.js"
+    },
+    {
+      "id": 2,
+      "title": "Social Media Dashboard",
+      "description": "Create an analytics dashboard for social media metrics"
+    },
+    {
+      "id": 3,
+      "title": "Task Management App",
+      "description": "Develop a collaborative task management application"
+    },
+    {
+      "id": 4,
+      "title": "Weather Forecast App",
+      "description": "Build a weather application using external APIs"
+    },
+    {
+      "id": 5,
+      "title": "Blog Platform",
+      "description": "Create a modern blogging platform with CMS features"
+    },
+    {
+      "id": 6,
+      "title": "Real-time Chat Application",
+      "description": "Build a real-time messaging app with WebSocket support"
+    },
+    {
+      "id": 7,
+      "title": "Portfolio Website Builder",
+      "description": "Create a drag-and-drop portfolio website builder"
+    },
+    {
+      "id": 8,
+      "title": "Expense Tracker",
+      "description": "Develop a personal finance and expense tracking application"
+    },
+    {
+      "id": 9,
+      "title": "Recipe Sharing Platform",
+      "description": "Build a community platform for sharing and discovering recipes"
+    },
+    {
+      "id": 10,
+      "title": "Fitness Tracking App",
+      "description": "Create a workout and fitness progress tracking application"
+    }
+  ],
+  "leaderboard": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "score": 2850,
+      "rank": 1,
+      "avatar": "https://ui-avatars.com/api/?name=Alice+Johnson&background=f59e0b&color=fff"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "score": 2340,
+      "rank": 2,
+      "avatar": "https://ui-avatars.com/api/?name=Bob+Smith&background=3b82f6&color=fff"
+    },
+    {
+      "id": 3,
+      "name": "Carol White",
+      "score": 2100,
+      "rank": 3,
+      "avatar": "https://ui-avatars.com/api/?name=Carol+White&background=8b5cf6&color=fff"
+    },
+    {
+      "id": 4,
+      "name": "David Brown",
+      "score": 1890,
+      "rank": 4,
+      "avatar": "https://ui-avatars.com/api/?name=David+Brown&background=10b981&color=fff"
+    },
+    {
+      "id": 5,
+      "name": "Emma Davis",
+      "score": 1650,
+      "rank": 5,
+      "avatar": "https://ui-avatars.com/api/?name=Emma+Davis&background=ec4899&color=fff"
+    },
+    {
+      "id": 6,
+      "name": "Frank Miller",
+      "score": 1520,
+      "rank": 6,
+      "avatar": "https://ui-avatars.com/api/?name=Frank+Miller&background=f97316&color=fff"
+    },
+    {
+      "id": 7,
+      "name": "Grace Wilson",
+      "score": 1380,
+      "rank": 7,
+      "avatar": "https://ui-avatars.com/api/?name=Grace+Wilson&background=06b6d4&color=fff"
+    },
+    {
+      "id": 8,
+      "name": "Henry Taylor",
+      "score": 1240,
+      "rank": 8,
+      "avatar": "https://ui-avatars.com/api/?name=Henry+Taylor&background=84cc16&color=fff"
+    },
+    {
+      "id": 9,
+      "name": "Ivy Anderson",
+      "score": 1100,
+      "rank": 9,
+      "avatar": "https://ui-avatars.com/api/?name=Ivy+Anderson&background=a855f7&color=fff"
+    },
+    {
+      "id": 10,
+      "name": "Jack Martinez",
+      "score": 980,
+      "rank": 10,
+      "avatar": "https://ui-avatars.com/api/?name=Jack+Martinez&background=ef4444&color=fff"
+    }
+  ]
+}
