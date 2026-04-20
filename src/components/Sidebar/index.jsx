@@ -46,7 +46,7 @@ const Sidebar = () => {
         {/* Logo - Hidden on mobile when sidebar is open */}
         <div className="hidden lg:block p-4 md:p-6 bg-white">
           <h1 className="text-xl md:text-2xl font-bold flex items-center gap-2 text-black">
-            <img src="./src/media/logo/logo.png" alt="logo" className='w-[24px] md:w-[32px]'/>
+            <img src="/logo.png" alt="logo" className='w-[24px] md:w-[32px]'/>
             <span className="text-3xl"></span>
             Rebel's Den
           </h1>

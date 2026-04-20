@@ -1,7 +1,5 @@
 import { useAppContext } from '../../context/AppContext';
 import ProgressBar from '../ProgressBar';
-import DoctorLeft from '../../media/logo/Doctor-Left.png';
-import DoctorRight from '../../media/logo/Doctor-Right.png';
 
 const ProgressSection = () => {
   const { user, loading } = useAppContext();
@@ -19,7 +17,7 @@ const ProgressSection = () => {
     <div className="relative bg-gradient-to-r from-blue-400 to-blue-800 rounded-2xl shadow-lg mb-6 text-white overflow-visible h-32">
       {/* Doctor Image - Left (Bottom aligned, hidden on mobile) */}
       <img 
-        src={DoctorLeft} 
+        src="/Doctor-Left.png" 
         alt="Doctor Left" 
         className="hidden md:block absolute left-2 bottom-0 h-28 w-auto object-contain z-20"
       />
@@ -53,7 +51,7 @@ const ProgressSection = () => {
 
       {/* Doctor Image - Right (Bottom aligned, hidden on mobile) */}
       <img 
-        src={DoctorRight} 
+        src="/Doctor-Right.png" 
         alt="Doctor Right" 
         className="hidden md:block absolute right-2 bottom-0 h-28 w-auto object-contain z-20"
       />

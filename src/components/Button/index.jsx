@@ -20,11 +20,11 @@ const Button = ({
       type={type}
       onClick={onClick}
       disabled={disabled}
-      className={`w-full flex items-center gap-3 px-4 py-3 transition-all duration-200 font-semibold ${variants[variant]} ${className} ${
-        disabled ? 'opacity-50 cursor-not-allowed bg-gray-400 hover:bg-gray-400' : ''
+      className={`w-full flex items-center gap-3 px-4 py-3 transition-all duration-200 font-semibold transform hover:scale-[1.02] active:scale-95 ${variants[variant]} ${className} ${
+        disabled ? 'opacity-50 cursor-not-allowed bg-gray-400 hover:bg-gray-400 hover:scale-100' : ''
       }`}
     >
-      {icon && <span className="text-xl">{icon}</span>}
+      {icon && <span className="text-xl transition-transform duration-200 group-hover:rotate-12">{icon}</span>}
       <span className="font-medium">{children}</span>
     </button>
   );
